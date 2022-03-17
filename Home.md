@@ -5,7 +5,7 @@ Welcome to the RPi4-wine-Gaming wiki!
 ## using
 
 # Wine
-## Wine Versions
+## Wine versions
 ## Wine stable / staging
 
 # Wrappers
